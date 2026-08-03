@@ -22,9 +22,9 @@ repository               : "thenicealex/CV"
 author:
   # Biographic information
   avatar           : "vitae.png"
-  name             : "LI FUKUN"
+  name             : "LI FUKUN (李富坤)"
   pronouns         : # example: "she/her"  
-  bio              : "Master's student in AI4Bio; visiting student at Shenzhen Bay Laboratory - generative modeling of RNA structures"
+  bio              : "Master's student in AI4Bio; visiting student at Shenzhen Bay Laboratory - generative modeling of RNA structures / 硕士在读 · AI4Bio（RNA 设计）· 深圳湾实验室客座学生"
   location         : "Henan, China"
   employer         : "Henan Normal University"
   uri              : # URL

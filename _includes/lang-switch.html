@@ -1,0 +1,9 @@
+{% if page.lang_alt %}
+<p class="page__lang-switch">
+  {% if page.lang == "zh" %}
+    <a href="{{ page.lang_alt | relative_url }}" class="btn btn--small">English</a>
+  {% else %}
+    <a href="{{ page.lang_alt | relative_url }}" class="btn btn--small">中文</a>
+  {% endif %}
+</p>
+{% endif %}

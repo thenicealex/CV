@@ -2,6 +2,8 @@
 permalink: /
 title: "LI FUKUN"
 author_profile: true
+lang: en
+lang_alt: /zh/
 redirect_from: 
   - /about/
   - /about.html
