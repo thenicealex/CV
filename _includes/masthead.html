@@ -8,12 +8,20 @@
         <ul class="visible-links">
           <li class="masthead__menu-item masthead__menu-item--lg"><a href="{{ base_path }}/">{{ site.title }}</a></li>
           {% for link in site.data.navigation.main %}
-            {% if link.url contains 'http' %}
-              {% assign domain = '' %}
+            {% if link.title == "中文" and page.lang_alt %}
+              {% if page.lang == "zh" %}
+                <li class="masthead__menu-item"><a href="{{ base_path }}{{ page.lang_alt }}">English</a></li>
               {% else %}
-              {% assign domain = base_path %}
+                <li class="masthead__menu-item"><a href="{{ base_path }}{{ page.lang_alt }}">中文</a></li>
+              {% endif %}
+            {% else %}
+              {% if link.url contains 'http' %}
+                {% assign domain = '' %}
+              {% else %}
+                {% assign domain = base_path %}
+              {% endif %}
+              <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}">{{ link.title }}</a></li>
             {% endif %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}">{{ link.title }}</a></li>
           {% endfor %}
         </ul>
         <ul class="hidden-links hidden"></ul>
