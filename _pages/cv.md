@@ -14,10 +14,14 @@ Education
 * M.S. candidate, Henan Normal University — research direction: AI4Bio (RNA design) (2025 – present)
 * B.S., Henan Normal University *(edit this line with your undergraduate details)*
 
+Research Experience
+======
+* **2025 – present**: Visiting student, Shenzhen Bay Laboratory (Yaoqi Zhou & Jian Zhan group) — generative modeling of RNA structures
+
 Research Interests
 ======
 * AI4Bio (artificial intelligence for biology)
-* RNA design
+* RNA design / generative modeling of RNA structures
 * Bioinformatics
 * Machine learning & deep learning
 * Quantum computing (2021 – 2022)
