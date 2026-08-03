@@ -22,6 +22,8 @@ My research interests include:
 ## News
 
 * **2025** — Started my Master's program at Henan Normal University (AI4Bio, RNA design); joined Shenzhen Bay Laboratory as a visiting student (Yaoqi Zhou & Jian Zhan group) working on generative modeling of RNA structures.
+* **2025** — Won Second Prize (national finals) in the 4th China Graduate Student Cybersecurity Innovation Competition ("Huawei Cup").
+* **2024** — Won First Prize and the Huawei Special Award in the 21st China Graduate Mathematical Contest in Modeling ("Huawei Cup"), ranked 3rd nationally in the problem.
 * **2021 – 2022** — Research in quantum computing; published a paper on optimizing quantum circuits based on Grover's search algorithm.
 
 ## Education
@@ -32,6 +34,11 @@ My research interests include:
 ## Research Experience
 
 * **2025 – present** — Visiting student, [Shenzhen Bay Laboratory](https://www.szbl.ac.cn) (Yaoqi Zhou & Jian Zhan group): generative modeling of RNA structures.
+
+## Awards & Honors
+
+* **2025** — Second Prize, national finals, 4th China Graduate Student Cybersecurity Innovation Competition ("Huawei Cup").
+* **2024** — First Prize (ranked 3rd nationally in the problem) and Huawei Special Award, 21st China Graduate Mathematical Contest in Modeling ("Huawei Cup"). [University news](https://www.htu.edu.cn/yjsxy/2024/1209/c2839a331083/page.htm)
 
 ## Publications
 

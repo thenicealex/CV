@@ -18,6 +18,11 @@ Research Experience
 ======
 * **2025 – present**: Visiting student, Shenzhen Bay Laboratory (Yaoqi Zhou & Jian Zhan group) — generative modeling of RNA structures
 
+Awards & Honors
+======
+* **2025**: Second Prize, national finals, 4th China Graduate Student Cybersecurity Innovation Competition ("Huawei Cup")
+* **2024**: First Prize (ranked 3rd nationally in the problem) and Huawei Special Award, 21st China Graduate Mathematical Contest in Modeling ("Huawei Cup") — [university news](https://www.htu.edu.cn/yjsxy/2024/1209/c2839a331083/page.htm)
+
 Research Interests
 ======
 * AI4Bio (artificial intelligence for biology)
