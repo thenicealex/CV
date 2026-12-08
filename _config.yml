@@ -11,7 +11,7 @@ locale                   : "en-US"
 title                    : "LI FUKUN"
 title_separator          : "-"
 name                     : &name "LI FUKUN"
-description              : &description "Master's student in AI4Bio - focusing on RNA design"
+description              : &description "Master's student in Computer Science — RNA and protein design with geometric deep learning and generative models"
 url                      : https://www.bitw.top # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "thenicealex/CV"
@@ -24,8 +24,8 @@ author:
   avatar           : "vitae.png"
   name             : "LI FUKUN (李富坤)"
   pronouns         : # example: "she/her"  
-  bio              : "Master's student in AI4Bio; visiting student at Shenzhen Bay Laboratory - generative modeling of RNA structures / 硕士在读 · AI4Bio（RNA 设计）· 深圳湾实验室客座学生"
-  location         : "Henan, China"
+  bio              : "M.S. student at Henan Normal University; visiting student at Shenzhen Bay Laboratory — RNA & protein design with geometric deep learning and generative models / 河南师范大学硕士在读 · 深圳湾实验室客座学生 · 几何深度学习与生物大分子生成建模"
+  location         : "Zhengzhou, Henan, China"
   employer         : "Henan Normal University"
   uri              : # URL
   email            : "lifukun@stu.htu.edu.cn" 
@@ -76,12 +76,14 @@ author:
 
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
-  books:
-    title: 'Books'
   manuscripts:
-    title: 'Journal Articles'    
+    title: 'Journal Papers'
+  preprints:
+    title: 'Preprint Papers'
   conferences:
     title: 'Conference Papers'
+  books:
+    title: 'Books'
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
