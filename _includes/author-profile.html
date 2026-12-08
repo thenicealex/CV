@@ -15,7 +15,7 @@
         {% if avatar_webp != author.avatar %}
           <source srcset="{{ avatar_webp | prepend: '/images/' | prepend: base_path }}" type="image/webp">
         {% endif %}
-        <img src="{{ author.avatar | prepend: '/images/' | prepend: base_path }}" class="author__avatar" alt="{{ author.name }}" width="175" height="175" decoding="async" fetchpriority="high">
+        <img src="{{ author.avatar | prepend: '/images/' | prepend: base_path }}" alt="{{ author.name }}" width="175" height="175" decoding="async" fetchpriority="high">
       </picture>
     {% endif %}
   </div>

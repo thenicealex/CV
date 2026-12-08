@@ -10,11 +10,17 @@ html {
 }
 
 .svg-icon {
+  box-sizing: content-box;
   display: inline-block;
-  width: 1em;
-  height: 1em;
-  vertical-align: -0.125em;
+  width: 1.15em;
+  height: 1.15em;
+  vertical-align: -0.18em;
   fill: currentColor;
+
+  &.icon-pad-right {
+    padding-right: 0;
+    margin-right: 0.55em;
+  }
 }
 
 .author__urls.is--visible {
