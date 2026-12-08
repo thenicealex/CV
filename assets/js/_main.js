@@ -1,65 +1,76 @@
-/* ==========================================================================
-   jQuery plugin settings and other scripts
-   ========================================================================== */
+/* Zero-dependency vanilla JS: Greedy Navigation, Sticky Footer, Follow Menu */
+(function () {
+  var nav = document.getElementById('site-nav');
+  if (nav) {
+    var btn = nav.querySelector('button');
+    var vlinks = nav.querySelector('.visible-links');
+    var hlinks = nav.querySelector('.hidden-links');
+    var breaks = [];
 
-$(document).ready(function(){
-  // Sticky footer
-  var bumpIt = function() {
-      $("body").css("margin-bottom", $(".page__footer").outerHeight(true));
-    },
-    didResize = false;
+    function updateNav() {
+      if (!btn || !vlinks || !hlinks) return;
+      var availableSpace = btn.classList.contains('hidden')
+        ? nav.clientWidth
+        : nav.clientWidth - btn.offsetWidth - 30;
 
-  bumpIt();
-
-  $(window).resize(function() {
-    didResize = true;
-  });
-  setInterval(function() {
-    if (didResize) {
-      didResize = false;
-      bumpIt();
-    }
-  }, 250);
-  
-  // FitVids init
-  fitvids();
-
-  // Follow menu drop down
-  $(".author__urls-wrapper button").on("click", function() {
-    $(".author__urls").fadeToggle("fast", function() {});
-    $(".author__urls-wrapper button").toggleClass("open");
-  });
-
-  // init smooth scroll, this needs to be slightly more than then fixed masthead height
-  $("a").smoothScroll({offset: -65});
-
-  // add lightbox class to all image links
-  $("a[href$='.jpg'],a[href$='.jpeg'],a[href$='.JPG'],a[href$='.png'],a[href$='.gif']").addClass("image-popup");
-
-  // Magnific-Popup options
-  $(".image-popup").magnificPopup({
-    type: 'image',
-    tLoading: 'Loading image #%curr%...',
-    gallery: {
-      enabled: true,
-      navigateByImgClick: true,
-      preload: [0,1] // Will preload 0 - before current, and 1 after the current image
-    },
-    image: {
-      tError: '<a href="%url%">Image #%curr%</a> could not be loaded.',
-    },
-    removalDelay: 500, // Delay in milliseconds before popup is removed
-    // Class that is added to body when popup is open.
-    // make it unique to apply your CSS animations just to this exact popup
-    mainClass: 'mfp-zoom-in',
-    callbacks: {
-      beforeOpen: function() {
-        // just a hack that adds mfp-anim class to markup
-        this.st.image.markup = this.st.image.markup.replace('mfp-figure', 'mfp-figure mfp-with-anim');
+      if (vlinks.offsetWidth > availableSpace) {
+        var candidates = vlinks.querySelectorAll(':scope > *:not(.masthead__menu-item--lg)');
+        if (candidates.length > 0) {
+          breaks.push(vlinks.offsetWidth);
+          hlinks.insertBefore(candidates[candidates.length - 1], hlinks.firstChild);
+          btn.classList.remove('hidden');
+        }
+      } else {
+        while (breaks.length > 0 && availableSpace > breaks[breaks.length - 1] && hlinks.firstElementChild) {
+          vlinks.appendChild(hlinks.firstElementChild);
+          breaks.pop();
+        }
+        if (breaks.length < 1) {
+          btn.classList.add('hidden');
+          hlinks.classList.add('hidden');
+        }
       }
-    },
-    closeOnContentClick: true,
-    midClick: true // allow opening popup on middle mouse click. Always set it to true if you don't provide alternative source.
-  });
 
-});
+      btn.setAttribute('count', String(breaks.length));
+      if (vlinks.offsetWidth > availableSpace && vlinks.querySelectorAll(':scope > *:not(.masthead__menu-item--lg)').length > 0) {
+        updateNav();
+      }
+    }
+
+    if (btn && hlinks) {
+      btn.addEventListener('click', function () {
+        hlinks.classList.toggle('hidden');
+        btn.classList.toggle('close');
+      });
+    }
+
+    window.addEventListener('resize', updateNav, { passive: true });
+    updateNav();
+  }
+
+  // Sticky footer (event-driven, no setInterval polling)
+  var footer = document.querySelector('.page__footer');
+  if (footer) {
+    var syncFooter = function () {
+      var style = window.getComputedStyle(footer);
+      var h = footer.offsetHeight + parseFloat(style.marginTop || 0) + parseFloat(style.marginBottom || 0);
+      document.body.style.marginBottom = h + 'px';
+    };
+    syncFooter();
+    if (typeof ResizeObserver !== 'undefined') {
+      new ResizeObserver(syncFooter).observe(footer);
+    } else {
+      window.addEventListener('resize', syncFooter, { passive: true });
+    }
+  }
+
+  // Follow menu toggle on mobile
+  var followBtn = document.querySelector('.author__urls-wrapper button');
+  var followUrls = document.querySelector('.author__urls');
+  if (followBtn && followUrls) {
+    followBtn.addEventListener('click', function () {
+      followUrls.classList.toggle('is--visible');
+      followBtn.classList.toggle('open');
+    });
+  }
+})();

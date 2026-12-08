@@ -169,6 +169,12 @@ exclude:
   - assets/js/_main.js
   - assets/js/plugins
   - assets/js/vendor
+  - assets/webfonts
+  - assets/fonts
+  - assets/css/academicons.css
+  - assets/css/academicons.min.css
+  - .DS_Store
+  - "**/.DS_Store"
   - CHANGELOG
   - Capfile
   - config
@@ -197,7 +203,7 @@ markdown: kramdown
 highlighter: rouge
 lsi: false
 excerpt_separator: "\n\n"
-incremental: false
+incremental: true
 
 
 # Markdown Processing

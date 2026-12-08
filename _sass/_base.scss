@@ -5,6 +5,20 @@ html {
   /* sticky footer fix */
   position: relative;
   min-height: 100%;
+  scroll-behavior: smooth;
+  scroll-padding-top: 65px;
+}
+
+.svg-icon {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.125em;
+  fill: currentColor;
+}
+
+.author__urls.is--visible {
+  display: block;
 }
 
 body {
