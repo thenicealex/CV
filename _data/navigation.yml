@@ -3,28 +3,21 @@
 # Changing the order here will adjust the order and you can also add additional
 # links. Removing a link prevents it from showing in the header, but does not
 # prevent it from being included in the site.
+#
+# Talks / Teaching / Blog Posts / Guide nav entries were removed because those
+# sections still only had AcademicPages template placeholders. To restore a
+# section later: move its files back from _unpublished/, then re-add the
+# corresponding nav entry below (see _unpublished/README.md).
 
 main:
   - title: "Publications"
     url: /publications/
 
-  - title: "Talks"
-    url: /talks/    
-
-  - title: "Teaching"
-    url: /teaching/    
-    
   - title: "Portfolio"
     url: /portfolio/
         
-  - title: "Blog Posts"
-    url: /year-archive/
-    
   - title: "CV"
     url: /cv/
-    
-  - title: "Guide"
-    url: /markdown/
     
   - title: "中文"
     url: /zh/
