@@ -332,11 +332,14 @@ whitelist:
 #  - <base_path>/tags/my-awesome-tag/index.html ~> path: /tags/
 #  - <base_path/categories/my-awesome-category/index.html ~> path: /categories/
 #  - <base_path/my-awesome-category/index.html ~> path: /
+# Category/tag archive pages were AcademicPages placeholders and are unpublished
+# under _unpublished/pages/. Leaving type unset avoids taxonomy links that would
+# 404. Publications still group via site.publication_category + post.category.
 category_archive:
-  type: liquid
+  # type: liquid
   path: /categories/
 tag_archive:
-  type: liquid
+  # type: liquid
   path: /tags/
 # https://github.com/jekyll/jekyll-archives
 # jekyll-archives:
