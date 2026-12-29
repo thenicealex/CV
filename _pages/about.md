@@ -11,7 +11,7 @@ redirect_from:
 
 # About me
 
-I am an M.S. student in Computer Science and Technology at [Henan Normal University](https://www.htu.edu.cn) (Sep 2024 – Jun 2027, expected). Since June 2024, I have been a visiting student at [Shenzhen Bay Laboratory](https://www.szbl.ac.cn/) in the [Yaoqi Zhou](https://en.wikipedia.org/wiki/Yaoqi_Zhou) & Jian Zhan Group, working on **RNA structure–sequence co-generation**.
+I am an M.S. student in Computer Science and Technology at [Henan Normal University](https://www.htu.edu.cn) (Sep 2024 – Jun 2027, expected). Since June 2024, I have been a visiting student at [Shenzhen Bay Laboratory](https://www.szbl.ac.cn/) in the [Yaoqi Zhou](https://en.szbl.ac.cn/research/groups/Yaoqi-Zhou.htm) & Jian Zhan Group, working on **RNA structure–sequence co-generation**.
 
 My research focuses on **RNA and protein design with geometric deep learning and generative models**, especially efficient 3D structure generation.
 
